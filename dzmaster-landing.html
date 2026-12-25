@@ -170,6 +170,11 @@
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 10px;}
   footer .fitem{white-space:nowrap;}
   @media (max-width:340px){ footer .fitem{white-space:normal;} }
+  .final-cta .hero-ctas{margin-top:0;}
+  @media (max-width:640px){
+    .hero-ctas{flex-direction:column;align-items:stretch;max-width:360px;margin-left:auto;margin-right:auto;}
+    .hero-ctas a{display:block;text-align:center;padding:14px 16px;line-height:1.35;}
+  }
 </style>
 <script data-goatcounter="https://dzmaster.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -266,8 +271,10 @@
     <div class="final-cta">
       <h2>Vyzkoušejte DZMASTER na vlastním tracku</h2>
       <p>Bez registrace. Bez serveru. Bez čekání.</p>
-      <a href="dzmaster.html?lang=cs" class="btn-primary">Otevřít DZMASTER →</a>
-      <a href="https://uklidnito.gumroad.com/l/dzmaster" class="btn-secondary" target="_blank" rel="noopener">Verze pro Windows bez limitu (Gumroad)</a>
+      <div class="hero-ctas">
+        <a href="dzmaster.html?lang=cs" class="btn-primary">Otevřít DZMASTER →</a>
+        <a href="https://uklidnito.gumroad.com/l/dzmaster" class="btn-secondary" target="_blank" rel="noopener">Verze pro Windows bez limitu (Gumroad)</a>
+      </div>
     </div>
   </section>
 </main>
