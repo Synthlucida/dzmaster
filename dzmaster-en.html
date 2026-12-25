@@ -599,6 +599,8 @@
       <span class="status-line" id="status-line" data-i18n="status_idle">Upload a WAV file to get started.</span>
     </div>
 
+    <p id="limit-box" style="font-size:.85rem;opacity:.8;margin:10px 0"><span data-i18n="limit_note">The online version is limited to 3 masterings per calendar month per IP address. Every successful run counts, including the same track again. BPM measurement is unlimited. Only an anonymized fingerprint of your IP address is stored for the counter.</span> <strong id="limit-left"></strong></p>
+
     <div class="progress" id="progress"><div class="bar"></div></div>
 
     <div class="bpm-only" id="bpm-only" aria-live="polite">
@@ -740,7 +742,7 @@
       <div class="q" data-i18n="how_q4">4. Safe limiting</div>
       <div class="a" data-i18n="how_a4">A look-ahead limiter guarantees peaks never exceed the chosen preset's safe ceiling (−1 dBTP for most presets, −1.5 dBTP for Vinyl, and −3 dBTP for Podcast/Audiobook) — preventing clipping during streaming playback or lossy (MP3/AAC) encoding.</div>
       <div class="q" data-i18n="how_q5">5. Export</div>
-      <div class="a" data-i18n="how_a5">The result is packaged into a downloadable WAV file right in your browser. Nothing is ever uploaded or stored.</div>
+      <div class="a" data-i18n="how_a5">The result is packaged into a downloadable WAV file right in your browser. Your track is never uploaded or stored.</div>
       <div class="q" data-i18n="how_q6">6. Optional advanced features</div>
       <div class="a" data-i18n="how_a6">Advanced settings also let you turn on: 3-band EQ (bass/mid/treble), stereo width, multiband compression (bass, mid and treble compressed separately, so a loud bass hit no longer drags the highs down with it), mono bass below a chosen frequency (safer playback on mono systems and vinyl), gentle saturation for harmonic coloration, and trimming silence from the start/end with a gentle fade. All are off by default (or neutral) and have no effect on the result unless you turn them on. (16-bit exports also get gentle dithering automatically, reducing audible rounding distortion.)</div>
     </div>
@@ -2327,6 +2329,10 @@
       brand_sub: "by SYNTHLUCIDA",
       hero_h1: 'Mastering na jedno kliknutí — <span class="grad">přímo v prohlížeči</span>',
       hero_p: "Nahrajte WAV, vyberte cílovou platformu a DZMASTER během pár vteřin doladí hlasitost a špičky, aby stopa hrála čistě a konzistentně na Spotify, YouTube i běžných přehrávačích.",
+      limit_note: "Online verze je omezena na 3 masteringy za kalendářní měsíc na jednu IP adresu. Každé úspěšné zpracování se počítá, i stejný track znovu. Měření BPM je bez omezení. Kvůli počítadlu se ukládá jen anonymizovaný otisk IP adresy.",
+      limit_left: "Zbývá tento měsíc: {n} z 3.",
+      err_limit: "Měsíční limit 3 masteringů je vyčerpán. Obnoví se 1. dne dalšího měsíce.",
+      err_limit_net: "Nepodařilo se ověřit limit. Zkontrolujte připojení a zkuste to znovu.",
       trust_1: "🔒 Soubor se nikam neodesílá", trust_2: "⚡ Zpracování v prohlížeči", trust_3: "🆓 Zdarma, bez registrace",
       promo_tag: "Tip od SYNTHLUCIDA",
       promo_title: "RELAXPLAYER — hudební přehrávač pro klid a soustředění",
@@ -2421,7 +2427,7 @@
       how_q2: "2. Čištění a jemná komprese", how_a2: 'Odstraní se stejnosměrná složka a neslyšitelný rachot pod 20 Hz, poté jemný "glue" kompresor (ve výchozím nastavení jednopásmový) mírně vyrovná dynamiku.',
       how_q3: "3. Vyrovnání hlasitosti", how_a3: "Track se zesílí nebo zeslabí na přesnou cílovou hlasitost zvolené předvolby.",
       how_q4: "4. Bezpečný limiter", how_a4: "Look-ahead limiter zajistí, že špičky nikdy nepřekročí bezpečný strop zvolené předvolby (−1 dBTP u většiny předvoleb, −1.5 dBTP u Vinylu a −3 dBTP u Podcastu/Audioknihy) — nedojde tak k ořezání při přehrávání na streamovacích službách ani po kompresi do MP3/AAC.",
-      how_q5: "5. Export", how_a5: "Výsledek se rovnou v prohlížeči zabalí do WAV souboru ke stažení. Nic se nikam neposílá ani neukládá.",
+      how_q5: "5. Export", how_a5: "Výsledek se rovnou v prohlížeči zabalí do WAV souboru ke stažení. Váš track se nikam neposílá ani neukládá.",
       how_q6: "6. Volitelné pokročilé funkce", how_a6: 'V Pokročilém nastavení si navíc můžete zapnout: 3pásmový EQ (basy/středy/výšky), stereo šířku, vícepásmovou kompresi (basy, středy a výšky se komprimují zvlášť, takže hlasitý bas "nestahuje" výšky dolů), basy do mono pod zvolenou frekvencí (bezpečnější přehrávání na mono systémech a vinylu), jemnou saturaci pro harmonické zabarvení a oříznutí ticha na začátku/konci s jemným fade. Všechny jsou ve výchozím stavu vypnuté nebo neutrální a na výsledek nemají žádný vliv, dokud je sami nezapnete. (Při exportu do 16-bit se navíc automaticky použije jemný dithering, který sníží slyšitelné zkreslení od zaokrouhlování.)',
       footer_text: "DZMASTER je součástí rodiny nástrojů SYNTHLUCIDA.", footer_more: "O nástroji", footer_privacy: "Ochrana soukromí",
       err_not_wav: "Tohle nevypadá jako WAV soubor (chybí RIFF/WAVE hlavička). Nahrajte prosím soubor ve formátu .wav.",
@@ -2446,6 +2452,10 @@
       brand_sub: "by SYNTHLUCIDA",
       hero_h1: 'One-click mastering — <span class="grad">right in your browser</span>',
       hero_p: "Upload a WAV, pick a target platform, and DZMASTER tunes loudness and peaks in seconds so your track plays clean and consistent on Spotify, YouTube and everyday players.",
+      limit_note: "The online version is limited to 3 masterings per calendar month per IP address. Every successful run counts, including the same track again. BPM measurement is unlimited. Only an anonymized fingerprint of your IP address is stored for the counter.",
+      limit_left: "Left this month: {n} of 3.",
+      err_limit: "You have used all 3 masterings this month. The limit resets on the 1st of next month.",
+      err_limit_net: "Could not verify the limit. Check your connection and try again.",
       trust_1: "🔒 Your file never leaves your device", trust_2: "⚡ Processed in your browser", trust_3: "🆓 Free, no sign-up",
       promo_tag: "A tip from SYNTHLUCIDA",
       promo_title: "RELAXPLAYER — a music player for calm and focus",
@@ -2540,7 +2550,7 @@
       how_q2: "2. Cleanup & gentle glue compression", how_a2: "Removes DC offset and inaudible sub-20Hz rumble, then a gentle glue compressor (single-band by default) slightly evens out dynamics.",
       how_q3: "3. Loudness matching", how_a3: "The track is turned up or down to hit the exact target loudness of the chosen preset.",
       how_q4: "4. Safe limiting", how_a4: "A look-ahead limiter guarantees peaks never exceed the chosen preset's safe ceiling (−1 dBTP for most presets, −1.5 dBTP for Vinyl, and −3 dBTP for Podcast/Audiobook) — preventing clipping during streaming playback or lossy (MP3/AAC) encoding.",
-      how_q5: "5. Export", how_a5: "The result is packaged into a downloadable WAV file right in your browser. Nothing is ever uploaded or stored.",
+      how_q5: "5. Export", how_a5: "The result is packaged into a downloadable WAV file right in your browser. Your track is never uploaded or stored.",
       how_q6: "6. Optional advanced features", how_a6: "Advanced settings also let you turn on: 3-band EQ (bass/mid/treble), stereo width, multiband compression (bass, mid and treble compressed separately, so a loud bass hit no longer drags the highs down with it), mono bass below a chosen frequency (safer playback on mono systems and vinyl), gentle saturation for harmonic coloration, and trimming silence from the start/end with a gentle fade. All are off by default (or neutral) and have no effect on the result unless you turn them on. (16-bit exports also get gentle dithering automatically, reducing audible rounding distortion.)",
       footer_text: "DZMASTER is part of the SYNTHLUCIDA tools family.", footer_more: "About this tool", footer_privacy: "Privacy Policy",
       err_not_wav: "This doesn't look like a WAV file (no RIFF/WAVE header found). Please upload a .wav file.",
@@ -3405,6 +3415,39 @@
   abBeforeBtn.addEventListener('click', function(){ switchPreview('before'); });
   abAfterBtn.addEventListener('click', function(){ switchPreview('after'); });
 
+  // Limit online verze (ze souboru na disku se neuplatňuje)
+  var LIMIT_URL = 'https://dzmaster-limit.zanta-david.workers.dev/';
+  var LIMITED = /^https?:$/.test(location.protocol);
+  var limitLeft = null;
+  function renderLimit(){
+    var box = document.getElementById('limit-box');
+    box.style.display = LIMITED ? '' : 'none';
+    document.getElementById('limit-left').textContent = limitLeft === null ? '' : t('limit_left').replace('{n}', limitLeft);
+  }
+  function askLimit(method){
+    if (!LIMITED) return Promise.resolve(true);
+    return fetch(LIMIT_URL, { method: method, cache: 'no-store' }).then(function(r){
+      if (!r.ok && r.status !== 429) throw new Error('limit');
+      return r.json().then(function(d){
+        limitLeft = d.remaining; renderLimit();
+        return method === 'GET' ? d.remaining > 0 : r.ok;
+      });
+    });
+  }
+  function withLimit(job, method, next){
+    askLimit(method).then(function(ok){
+      if (job.id !== activeJobId) return;
+      if (ok) { next(); return; }
+      activeJobId = 0; setBusy(false); setError('err_limit');
+    }).catch(function(){
+      if (job.id !== activeJobId) return;
+      activeJobId = 0; setBusy(false); setError('err_limit_net');
+    });
+  }
+  ['lang-cs','lang-en'].forEach(function(id){ document.getElementById(id).addEventListener('click', renderLimit); });
+  renderLimit();
+  askLimit('GET').catch(function(){});
+
   // ---------------------------------------------------------------------
   // Processing
   // ---------------------------------------------------------------------
@@ -3428,7 +3471,8 @@
     hideResults();
     setBusy(true);
 
-    runProcessing(job);
+    setStatus('status_processing');
+    withLimit(job, 'GET', function(){ runProcessing(job); });
   });
 
   bpmBtn.addEventListener('click', function(){
@@ -3477,7 +3521,7 @@
         // Silent input: nothing to master.
         if (msg.silent) { activeJobId = 0; setBusy(false); setError('err_silent'); return; }
 
-        showResult(job, msg);
+        withLimit(job, 'POST', function(){ showResult(job, msg); });
       };
       worker.onerror = function(err){
         if (err && err.preventDefault) err.preventDefault();
